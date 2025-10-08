@@ -1,0 +1,23 @@
+{
+  "Comment": "Customer service triage workflow",
+  "StartAt": "ClassifyIntent",
+  "States": {
+    "ClassifyIntent": {
+      "Type": "Task",
+      "Resource": "${classify_intent_lambda_arn}",
+      "ResultPath": "$.classification",
+      "Next": "GenerateDraft"
+    },
+    "GenerateDraft": {
+      "Type": "Task",
+      "Resource": "${generate_draft_lambda_arn}",
+      "ResultPath": "$.llmDraft",
+      "Next": "PersistResult"
+    },
+    "PersistResult": {
+      "Type": "Task",
+      "Resource": "${persist_lambda_arn}",
+      "End": true
+    }
+  }
+}

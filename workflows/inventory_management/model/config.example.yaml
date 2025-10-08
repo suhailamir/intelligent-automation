@@ -1,0 +1,9 @@
+dataset:
+  s3_uri: "s3://sales-automation-raw/sales/daily/*.csv"
+  local_cache: "data/sample_sales.csv"
+model:
+  forecast_horizon_days: 7
+  export_s3_uri: "s3://sales-automation-models/inventory_forecaster/latest"
+retraining:
+  cadence: "cron(0 3 ? * SUN *)"  # Sundays at 03:00 UTC
+  pipeline_trigger_rule: "inventory-model-retrain"

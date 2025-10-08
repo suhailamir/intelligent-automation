@@ -1,0 +1,12 @@
+{
+  "ticket_id": "TCK-20240521-001",
+  "subject": "Where is my order?",
+  "body": "Hi team, my order #44321 was due yesterday but I have not received any updates.",
+  "priority": "normal",
+  "requester_email": "customer@example.com",
+  "metadata": {
+    "order_id": "44321",
+    "last_tracking_event": "In transit - regional facility",
+    "customer_tier": "Gold"
+  }
+}

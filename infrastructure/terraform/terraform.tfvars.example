@@ -1,0 +1,4 @@
+aws_region   = "us-east-1"
+environment  = "dev"
+lambda_code_bucket = "your-artifact-bucket"
+lambda_code_prefix = "automation"

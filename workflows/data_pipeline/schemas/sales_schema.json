@@ -1,0 +1,25 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "SalesRecord",
+  "type": "object",
+  "properties": {
+    "order_id": {"type": "string"},
+    "order_date": {"type": "string", "format": "date-time"},
+    "sku": {"type": "string"},
+    "units_sold": {"type": "integer"},
+    "unit_price": {"type": "number"},
+    "discount": {"type": "number"},
+    "promo_flag": {"type": "boolean"},
+    "channel": {"type": "string"},
+    "region": {"type": "string"},
+    "inventory_level": {"type": "integer"}
+  },
+  "required": [
+    "order_id",
+    "order_date",
+    "sku",
+    "units_sold",
+    "unit_price",
+    "inventory_level"
+  ]
+}

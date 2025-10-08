@@ -1,0 +1,9 @@
+helpdesk:
+  api_base: "https://your-subdomain.zendesk.com/api/v2"
+  api_key: "env:HELPDESK_API_KEY"
+llm:
+  provider: "openai"
+  model: "gpt-4.1-mini"
+  api_key: "env:CS_LLM_API_KEY"
+eventbridge:
+  bus_name: "sales-automation-bus"
